@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OTP Bank Login — Verify</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Verify OTP</h1>
+      <form id="verify-form">
+        <label>Username
+          <input id="username" name="username" required />
+        </label>
+        <label>OTP
+          <input id="otp" name="otp" required inputmode="numeric" />
+        </label>
+        <button type="submit">Verify</button>
+      </form>
+      <div id="msg" role="status"></div>
+      <p><a href="/">Back to request</a></p>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

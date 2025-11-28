@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OTP Bank Login — Request OTP</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Bank Login (OTP)</h1>
+      <form id="request-form">
+        <label>Username
+          <input id="username" name="username" required />
+        </label>
+        <label>Email (for OTP)
+          <input id="contact" name="contact" type="email" placeholder="you@example.com" />
+        </label>
+        <button type="submit">Request OTP</button>
+      </form>
+
+      <div id="msg" role="status"></div>
+
+      <p>
+        After requesting an OTP, open the <a href="/verify.html">verify page</a> to complete login.
+      </p>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
